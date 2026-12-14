@@ -1,0 +1,16 @@
+# Keep voter codes and generated voting material in these local paths.
+codes.txt
+voter-codes*.txt
+voter_codes*.txt
+voter-links*.txt
+private/
+output/
+*.pdf
+
+# Python and local environment
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
